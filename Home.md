@@ -1,4 +1,4 @@
-# Home Page
+# Welcome!
 
 Welcome to the task-tracker wiki!
 
